@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de adivinhação</title>
+</head>
+<body>
+    <h1>Jogo de adivinhação</h1>
+    <h2>digite um número entre 1 e 100 e veja se você acerta!</h2>
+    <p><strong>Vidas restantes: <span id="lives">10</span></strong></p>
+    <p>Digite um número entre 1 e 100:</p>
+    <input type="number" id="guess" min="1" max="100">
+    <button onclick="checkGuess()">Chutar</button>
+    <button onclick="resetGame()">Novo Jogo</button>
+    <p id="result"></p>
+
+    <script src="game.js"></script>
+    
+</body>
+</html>
